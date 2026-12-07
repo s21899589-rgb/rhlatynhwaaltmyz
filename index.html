@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رحلتي نحو التميّز | مدرسة ظبية بنت النعمان (١-٨) للتعليم الأساسي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f294a;
+      --navy-light: #1a3f6e;
+      --mint: #10b981;
+      --mint-soft: #d1fae5;
+      --mint-dark: #047857;
+      --gold: #f59e0b;
+      --gold-soft: #fef3c7;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px -5px rgba(15, 41, 74, 0.08), 0 8px 10px -6px rgba(15, 41, 74, 0.04);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Tajawal', sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); line-height: 1.65; }
+
+    /* Top Bar */
+    .topbar {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 16px rgba(15, 41, 74, 0.2);
+    }
+    .topbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-icon {
+      width: 44px; height: 44px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--gold), #fbbf24);
+      color: var(--navy); display: flex; align-items: center; justify-content: center;
+      font-size: 22px; font-weight: 900; box-shadow: 0 4px 10px rgba(245, 158, 11, 0.35);
+    }
+    .brand-text h1 { font-size: 1.25rem; font-weight: 800; line-height: 1.2; }
+    .brand-text span { font-size: 0.82rem; color: #cbd5e1; display: block; }
+
+    .nav-links { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .nav-links a {
+      color: #e2e8f0; text-decoration: none; font-size: 0.88rem; font-weight: 700;
+      padding: 7px 12px; border-radius: 10px; transition: 0.2s;
+    }
+    .nav-links a:hover { background: rgba(255,255,255,0.14); color: #fff; }
+    .share-btn-top {
+      background: var(--mint); color: #fff; border: none; padding: 8px 14px;
+      border-radius: 10px; font-weight: 700; font-size: 0.86rem; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: 0.2s;
+    }
+    .share-btn-top:hover { background: var(--mint-dark); transform: translateY(-1px); }
+
+    /* Container & Sections */
+    .container { max-width: 1200px; margin: 0 auto; padding: 24px 18px 60px; }
+    section { margin-bottom: 42px; scroll-margin-top: 84px; }
+    .section-header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 20px;
+    }
+    .section-title {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 1.45rem; font-weight: 800; color: var(--navy);
+    }
+    .section-title .badge-icon {
+      width: 38px; height: 38px; border-radius: 12px;
+      background: var(--mint-soft); color: var(--mint-dark);
+      display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;
+    }
+    .section-sub { color: var(--muted); font-size: 0.95rem; }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #163b6b 55%, #0f4c5c 100%);
+      color: #fff; border-radius: 24px; padding: 34px 28px;
+      position: relative; overflow: hidden; box-shadow: var(--shadow);
+    }
+    .hero::after {
+      content: "★"; position: absolute; left: -20px; bottom: -40px;
+      font-size: 220px; color: rgba(255,255,255,0.04); pointer-events: none;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 26px; align-items: center;
+    }
+    @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } }
+
+    .school-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2);
+      padding: 6px 14px; border-radius: 999px; font-size: 0.88rem; font-weight: 700;
+      margin-bottom: 14px; color: #fde68a;
+    }
+    .hero h2 { font-size: 2.1rem; font-weight: 900; margin-bottom: 10px; line-height: 1.25; }
+    .quote-banner {
+      background: rgba(16, 185, 129, 0.18); border-right: 4px solid var(--gold);
+      padding: 12px 16px; border-radius: 12px; font-size: 1.08rem; font-weight: 700;
+      color: #ecfdf5; margin-bottom: 16px;
+    }
+    .hero p { color: #e2e8f0; font-size: 1rem; margin-bottom: 20px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 12px; font-weight: 800; font-size: 0.95rem;
+      text-decoration: none; border: none; cursor: pointer; transition: 0.2s;
+    }
+    .btn-gold { background: var(--gold); color: var(--navy); box-shadow: 0 6px 16px rgba(245, 158, 11, 0.35); }
+    .btn-gold:hover { background: #fbbf24; transform: translateY(-2px); }
+    .btn-mint { background: var(--mint); color: #fff; box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3); }
+    .btn-mint:hover { background: var(--mint-dark); transform: translateY(-2px); }
+    .btn-outline-light {
+      background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.2); }
+
+    /* Countdown Box */
+    .countdown-card {
+      background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 20px; padding: 22px;
+      text-align: center;
+    }
+    .countdown-card h3 { font-size: 1.08rem; color: #fde68a; margin-bottom: 14px; }
+    .timer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px; }
+    .time-box {
+      background: rgba(15, 41, 74, 0.75); border-radius: 14px; padding: 12px 6px;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .time-box .num { font-size: 1.65rem; font-weight: 900; color: #fff; display: block; line-height: 1.1; }
+    .time-box .lbl { font-size: 0.78rem; color: #cbd5e1; }
+    .date-edit-row {
+      display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center;
+      font-size: 0.85rem; color: #e2e8f0;
+    }
+    .date-edit-row input {
+      padding: 6px 10px; border-radius: 8px; border: none; font-size: 0.85rem;
+      background: #fff; color: var(--navy); font-weight: 700;
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--card); border-radius: var(--radius); padding: 22px;
+      box-shadow: var(--shadow); border: 1px solid var(--border);
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+
+    /* Exam Schedule Controls & Table */
+    .controls-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 18px; background: #f8fafc; padding: 14px; border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+    .tab-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab-btn {
+      padding: 8px 16px; border-radius: 10px; border: 1px solid var(--border);
+      background: #fff; color: var(--navy); font-weight: 700; cursor: pointer; transition: 0.2s;
+    }
+    .tab-btn.active {
+      background: var(--navy); color: #fff; border-color: var(--navy);
+    }
+    .table-wrap { overflow-x: auto; border-radius: 14px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; background: #fff; }
+    th {
+      background: var(--navy); color: #fff; font-weight: 700; padding: 13px 12px;
+      text-align: center; font-size: 0.92rem;
+    }
+    td {
+      padding: 12px; text-align: center; border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+    tr.highlight-exam { background: #fef9c3; }
+    tr.highlight-exam td:first-child { border-right: 4px solid var(--gold); font-weight: 800; }
+    tr.weekend-row td {
+      background: #ecfdf5; color: var(--mint-dark); font-weight: 800; padding: 10px;
+    }
+    .badge-next {
+      background: var(--gold); color: var(--navy); font-size: 0.75rem; font-weight: 800;
+      padding: 2px 8px; border-radius: 999px; margin-right: 6px;
+    }
+    .action-icon-btn {
+      border: none; background: #f1f5f9; color: var(--navy); padding: 6px 9px;
+      border-radius: 8px; cursor: pointer; font-size: 0.85rem; margin: 0 2px; transition: 0.2s;
+    }
+    .action-icon-btn:hover { background: #e2e8f0; }
+    .action-icon-btn.star-active { background: var(--gold-soft); color: #b45309; }
+    .action-icon-btn.del-btn:hover { background: #fee2e2; color: #b91c1c; }
+
+    .add-exam-form {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px;
+      margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--border);
+    }
+    .add-exam-form input, .add-exam-form select {
+      padding: 10px 12px; border-radius: 10px; border: 1px solid #cbd5e1; font-size: 0.9rem;
+    }
+
+    /* Study Guide & Pomodoro & Checklist */
+    .guide-card {
+      background: #fff; border-radius: 16px; padding: 18px; border: 1px solid var(--border);
+      border-top: 4px solid var(--mint); box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+    .guide-card h4 { color: var(--navy); font-size: 1.05rem; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+    .guide-card ul { padding-right: 18px; color: #334155; font-size: 0.92rem; }
+    .guide-card li { margin-bottom: 5px; }
+
+    .pomodoro-box {
+      background: linear-gradient(135deg, #ecfdf5, #d1fae5); border: 1px solid #a7f3d0;
+      border-radius: 16px; padding: 20px; text-align: center;
+    }
+    .pomo-display { font-size: 2.4rem; font-weight: 900; color: var(--navy); margin: 8px 0; }
+    .checklist-item {
+      display: flex; align-items: center; gap: 10px; padding: 9px 12px;
+      border-radius: 10px; background: #f8fafc; margin-bottom: 8px; cursor: pointer;
+    }
+    .checklist-item input { width: 18px; height: 18px; accent-color: var(--mint); cursor: pointer; }
+    .checklist-item.done span { text-decoration: line-through; color: var(--muted); }
+    .progress-bar-bg {
+      height: 10px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 10px 0 14px;
+    }
+    .progress-bar-fill {
+      height: 100%; background: linear-gradient(90deg, var(--mint), var(--gold));
+      width: 0%; transition: width 0.3s ease;
+    }
+
+    /* Motivation Section */
+    .quote-box {
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      color: #fff; border-radius: 18px; padding: 24px; text-align: center;
+    }
+    .quote-text { font-size: 1.22rem; font-weight: 700; color: #fde68a; margin: 12px 0 16px; }
+    textarea, .text-input {
+      width: 100%; padding: 12px; border-radius: 12px; border: 1px solid #cbd5e1;
+      font-size: 0.95rem; resize: vertical;
+    }
+    .achievement-tag {
+      display: flex; justify-content: space-between; align-items: center;
+      background: #f0fdf4; border: 1px solid #bbf7d0; color: #166534;
+      padding: 8px 12px; border-radius: 10px; margin-top: 8px; font-weight: 600; font-size: 0.9rem;
+    }
+
+    /* Flip Cards */
+    .flip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 16px; }
+    .flip-card {
+      background: transparent; height: 145px; perspective: 1000px; cursor: pointer;
+    }
+    .flip-inner {
+      position: relative; width: 100%; height: 100%; text-align: center;
+      transition: transform 0.6s; transform-style: preserve-3d;
+    }
+    .flip-card.flipped .flip-inner { transform: rotateY(180deg); }
+    .flip-front, .flip-back {
+      position: absolute; width: 100%; height: 100%; backface-visibility: hidden;
+      border-radius: 16px; padding: 16px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+    .flip-front {
+      background: linear-gradient(135deg, #fef3c7, #fde68a); color: var(--navy);
+      border: 1px solid #fcd34d; font-weight: 800;
+    }
+    .flip-back {
+      background: var(--navy); color: #fff; transform: rotateY(180deg); font-size: 0.92rem;
+    }
+
+    /* Quiz & Readiness (Separated 5, 6, 7, 8) */
+    .grade-selector {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px;
+    }
+    .grade-pill {
+      padding: 10px 18px; border-radius: 12px; border: 2px solid var(--border);
+      background: #fff; color: var(--navy); font-weight: 800; cursor: pointer; transition: 0.2s;
+    }
+    .grade-pill.active {
+      background: var(--mint); color: #fff; border-color: var(--mint);
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+    }
+    .quiz-option {
+      display: block; width: 100%; text-align: right; padding: 12px 16px;
+      margin-bottom: 10px; border-radius: 12px; border: 1px solid #cbd5e1;
+      background: #f8fafc; font-weight: 700; color: var(--text); cursor: pointer; transition: 0.2s;
+    }
+    .quiz-option:hover { background: #eff6ff; border-color: var(--navy-light); }
+    .quiz-option.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+    .quiz-option.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+
+    .readiness-row { margin-bottom: 12px; }
+    .readiness-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 0.92rem; margin-bottom: 4px; }
+    input[type="range"] { width: 100%; accent-color: var(--navy); cursor: pointer; }
+
+    /* Social Worker Messages */
+    .sw-card {
+      background: #fff; border-radius: 16px; padding: 18px; border: 1px solid var(--border);
+      border-right: 5px solid var(--navy); display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .sw-card h4 { color: var(--navy); margin-bottom: 8px; font-size: 1.05rem; }
+    .sw-card p { color: #475569; font-size: 0.92rem; margin-bottom: 12px; }
+    .like-btn {
+      align-self: flex-start; background: #f1f5f9; border: none; padding: 6px 12px;
+      border-radius: 999px; font-weight: 700; font-size: 0.84rem; color: var(--navy); cursor: pointer;
+    }
+    .like-btn.liked { background: #fee2e2; color: #be123c; }
+
+    /* Footer */
+    footer {
+      background: var(--navy); color: #e2e8f0; text-align: center; padding: 28px 18px;
+      margin-top: 40px; border-top: 4px solid var(--gold);
+    }
+    footer strong { color: #fde68a; }
+
+    /* Toast */
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(100px);
+      background: var(--navy); color: #fff; padding: 12px 22px; border-radius: 999px;
+      font-weight: 700; box-shadow: 0 10px 25px rgba(0,0,0,0.25); z-index: 2000;
+      transition: transform 0.3s ease;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon">★</div>
+        <div class="brand-text">
+          <h1>رحلتي نحو التميّز</h1>
+          <span>مدرسة ظبية بنت النعمان (١-٨) للتعليم الأساسي</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#home">الرئيسية</a>
+        <a href="#schedule">جدول الاختبارات</a>
+        <a href="#prepare">استعدي للاختبارات</a>
+        <a href="#motivation">دافعيتي</a>
+        <a href="#quiz">اختبري معلوماتكِ</a>
+        <a href="#counselor">رسائل الأخصائيات</a>
+        <button class="share-btn-top" onclick="sharePlatform()">🔗 مشاركة المنصة</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="school-pill">🏫 مدرسة ظبية بنت النعمان (١-٨) للتعليم الأساسي | إعداد: أخصائيات مدرسة ظبية</div>
+          <h2>أهلاً بطالباتنا المبدعات في رحلة التفوق والنجاح ✨</h2>
+          <div class="quote-banner">«كل يوم تدرسين فيه هو خطوة تقرّبك من حلمك»</div>
+          <p>
+            منصة تفاعلية متكاملة صُمّمت خصيصاً لتهيئتكِ للاختبارات، وتنظيم وقت مذاكرتكِ بذكاء، وتعزيز ثقتكِ بنفسكِ خطوة بخطوة نحو القمة.
+          </p>
+          <div class="hero-actions">
+            <a href="#schedule" class="btn btn-gold">📅 الانتقال إلى جدول الاختبارات</a>
+            <a href="https://zawity.moe.gov.om/" target="_blank" rel="noopener" class="btn btn-mint">📚 بوابة زاويتي للملخصات والاختبارات</a>
+            <a href="#prepare" class="btn btn-outline-light">🧭 خطة الاستعداد</a>
+          </div>
+        </div>
+
+        <div class="countdown-card">
+          <h3>⏳ العد التنازلي لانطلاق الاختبارات</h3>
+          <div class="timer-grid">
+            <div class="time-box"><span class="num" id="cd-days">00</span><span class="lbl">يوم</span></div>
+            <div class="time-box"><span class="num" id="cd-hours">00</span><span class="lbl">ساعة</span></div>
+            <div class="time-box"><span class="num" id="cd-mins">00</span><span class="lbl">دقيقة</span></div>
+            <div class="time-box"><span class="num" id="cd-secs">00</span><span class="lbl">ثانية</span></div>
+          </div>
+          <div class="date-edit-row">
+            <label for="examStartInput">تعديل موعد البداية:</label>
+            <input type="datetime-local" id="examStartInput" onchange="updateCountdownTarget()" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Exam Schedule (Grades 5-8 Only) -->
+    <section id="schedule">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title"><span class="badge-icon">📅</span> جدول الاختبارات (الصفوف ٥ - ٨)</h2>
+          <p class="section-sub">الجداول المعتمدة للفصل الدراسي الأول (٢٠٢٦ / ٢٠٢٧م) مع إمكانية التعديل وتمييز الاختبار القادم</p>
+        </div>
+        <a href="https://zawity.moe.gov.om/" target="_blank" rel="noopener" class="btn btn-mint" style="padding: 9px 15px; font-size: 0.88rem;">
+          📖 تحميل ملخصات من زاويتي
+        </a>
+      </div>
+
+      <div class="card">
+        <div class="controls-bar">
+          <div class="tab-group">
+            <button class="tab-btn active" id="tab-78" onclick="switchScheduleGroup('78')">جدول الصفين السابع والثامن (٧ - ٨)</button>
+            <button class="tab-btn" id="tab-56" onclick="switchScheduleGroup('56')">جدول الصفين الخامس والسادس (٥ - ٦)</button>
+          </div>
+          <div class="tab-group">
+            <button class="tab-btn active" id="shift-morning" onclick="switchShift('morning')">☀️ الفترة الصباحية</button>
+            <button class="tab-btn" id="shift-evening" onclick="switchShift('evening')">🌙 الفترة المسائية</button>
+            <button class="tab-btn" id="shift-both" onclick="switchShift('both')">📋 الفترتان معاً</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table id="examTable">
+            <thead id="examTableHead"></thead>
+            <tbody id="examTableBody"></tbody>
+          </table>
+        </div>
+
+        <form class="add-exam-form" onsubmit="addExamRow(event)">
+          <input type="text" id="newDay" placeholder="اليوم (مثال: الاثنين)" required />
+          <input type="text" id="newDate" placeholder="التاريخ (مثال: ٢٠٢٦/١٢/٢٨م)" required />
+          <input type="text" id="newSubject" placeholder="اسم المادة" required />
+          <input type="text" id="newDuration" placeholder="زمن الامتحان (ساعة ونصف)" required />
+          <input type="text" id="newMorning" placeholder="وقت الصباحية (٨:٠٠ - ٩:٣٠)" required />
+          <input type="text" id="newEvening" placeholder="وقت المسائية (١١:٣٠ - ١:٠٠)" required />
+          <button type="submit" class="btn btn-mint" style="padding: 10px;">➕ إضافة مادة</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3. Prepare for Exams -->
+    <section id="prepare">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title"><span class="badge-icon">🧭</span> استعدي للاختبارات بذكاء</h2>
+          <p class="section-sub">دليلكِ العملي لتنظيم الوقت، التركيز، وتجاوز قلق الاختبارات بثقة</p>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 20px;">
+        <div class="guide-card">
+          <h4>🗺️ كيف أضع خطة للمذاكرة؟</h4>
+          <ul>
+            <li>قسّمي المنهج إلى وحدات صغيرة ووزّعيها على الأيام المتاحة.</li>
+            <li>ابدئي بالمواد التي تحتاج فهماً وتدريباً أكثر مثل الرياضيات والعلوم.</li>
+            <li>خصّصي يوماً للمراجعة الشاملة وحل نماذج اختبارات من <strong>زاويتي</strong>.</li>
+          </ul>
+        </div>
+        <div class="guide-card">
+          <h4>⏰ كيف أنظم وقتي؟</h4>
+          <ul>
+            <li>استخدمي تقنية <strong>بومودورو</strong>: ٢٥ دقيقة تركيز + ٥ دقائق راحة.</li>
+            <li>أبعدي الهاتف أو ضعيه على وضع الصامت أثناء جلسة المذاكرة.</li>
+            <li>حدّدي ٣ مهام دراسية أساسية فقط لإنجازها كل يوم.</li>
+          </ul>
+        </div>
+        <div class="guide-card">
+          <h4>🌿 كيف أتعامل مع التوتر والقلق؟</h4>
+          <ul>
+            <li>تنفّسي بعمق (شهيق ٤ ثوانٍ، حبس ٤ ثوانٍ، زفير ٦ ثوانٍ).</li>
+            <li>تذكّري أن الاختبار قياس لمعلوماتكِ وليس لقيمتكِ.</li>
+            <li>استبدلي عبارة «لن أستطيع» بعبارة «سأبذل جهدي وأتوكّل على الله».</li>
+          </ul>
+        </div>
+        <div class="guide-card">
+          <h4>🧠 أفضل طرق الحفظ والفهم والمراجعة</h4>
+          <ul>
+            <li>اربطي المعلومات بخرائط ذهنية وألوان مميزة.</li>
+            <li>اشرحي الدرس بصوت مسموع وكأنكِ معلمة تشرح لزميلاتها.</li>
+            <li>اختبري نفسكِ بإغلاق الكتاب واسترجاع الأفكار الرئيسية.</li>
+          </ul>
+        </div>
+        <div class="guide-card">
+          <h4>🌙 نصائح ليلة وصباح الاختبار</h4>
+          <ul>
+            <li>جهّزي أدواتكِ المدرسية وبطاقتكِ من المساء.</li>
+            <li>نامي مبكراً (٧ - ٨ ساعات) ليتمكن دماغكِ من تثبيت المعلومات.</li>
+            <li>تناولي إفطاراً صحياً خفيفاً واقرئي دعاء دخول الاختبار بهدوء.</li>
+          </ul>
+        </div>
+        <div class="pomodoro-box">
+          <h4>⏱️ مؤقت التركيز الذكي (بومودورو)</h4>
+          <p style="font-size: 0.86rem; color: var(--muted);">٢٥ دقيقة من التركيز العميق دون تشتت</p>
+          <div class="pomo-display" id="pomoDisplay">25:00</div>
+          <div style="display: flex; gap: 8px; justify-content: center;">
+            <button class="btn btn-mint" style="padding: 8px 14px;" onclick="startPomo()">▶ ابدئي</button>
+            <button class="btn btn-gold" style="padding: 8px 14px;" onclick="pausePomo()">⏸ إيقاف</button>
+            <button class="tab-btn" onclick="resetPomo()">🔄 إعادة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+          <h3 style="color: var(--navy);">✅ قائمة التحقق للاستعداد لكل اختبار</h3>
+          <span id="checklistPercent" style="font-weight: 800; color: var(--mint-dark);">الجاهزية: ٠٪</span>
+        </div>
+        <div class="progress-bar-bg"><div class="progress-bar-fill" id="checklistBar"></div></div>
+        <div class="grid-2" id="checklistContainer"></div>
+      </div>
+    </section>
+
+    <!-- 4. Motivation Section -->
+    <section id="motivation">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title"><span class="badge-icon">🌟</span> دافعيتي للتعلم والإنجاز</h2>
+          <p class="section-sub">مساحتكِ الخاصة لتجديد الحماس وتدوين أهدافكِ وإنجازاتكِ اليومية</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 20px;">
+        <div class="quote-box">
+          <span style="background: rgba(255,255,255,0.15); padding: 4px 12px; border-radius: 999px; font-size: 0.82rem;">✨ رسالة اليوم لكِ</span>
+          <div class="quote-text" id="dynamicQuote">«النجاح لا يأتي صدفة، بل هو ثمرة خطوات صغيرة تلتزمين بها كل يوم.»</div>
+          <button class="btn btn-gold" onclick="nextQuote()">🔄 عبارة تحفيزية جديدة</button>
+        </div>
+
+        <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+              <h3 style="color: var(--navy);">🎯 تحدي اليوم البسيط</h3>
+              <span id="starsCounter" style="background: var(--gold-soft); color: #92400e; padding: 4px 12px; border-radius: 999px; font-weight: 800;">⭐ رصيدكِ: ٠ نجمة</span>
+            </div>
+            <p id="dailyChallengeText" style="font-size: 1.02rem; font-weight: 700; color: #334155; background: #f8fafc; padding: 14px; border-radius: 12px; border: 1px dashed #cbd5e1;">
+              أنهي مراجعة درس واحد كامل اليوم ثم لخّصيه في ٥ نقاط رئيسية!
+            </p>
+          </div>
+          <div style="display: flex; gap: 10px; margin-top: 14px;">
+            <button class="btn btn-mint" onclick="completeChallenge()">🏆 أتممت التحدي (+١ نجمة)</button>
+            <button class="tab-btn" onclick="newChallenge()">تحدٍّ آخر</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="color: var(--navy); margin-bottom: 8px;">🎓 هدفي في هذا الفصل</h3>
+          <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 10px;">اكتبي المعدل أو التقدير الذي تطمحين لتحقيقه ليبقى أمام عينيكِ دائماً:</p>
+          <textarea id="semesterGoalInput" rows="4" placeholder="مثال: هدفي الحصول على تقدير ممتاز في جميع المواد ورفع مستواي في الرياضيات..."></textarea>
+          <button class="btn btn-mint" style="margin-top: 10px; width: 100%;" onclick="saveGoal()">💾 حفظ هدفي الدراسي</button>
+        </div>
+
+        <div class="card">
+          <h3 style="color: var(--navy); margin-bottom: 8px;">💪 مساحة «أنا أستطيع» لإنجازاتي</h3>
+          <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 10px;">سجّلي كل إنجاز دراسي حققتِه مهما كان بسيطاً:</p>
+          <div style="display: flex; gap: 8px;">
+            <input type="text" id="achievementInput" class="text-input" placeholder="مثال: حللت نموذج اختبار العلوم كاملاً..." />
+            <button class="btn btn-gold" onclick="addAchievement()">إضافة</button>
+          </div>
+          <div id="achievementsList" style="margin-top: 10px;"></div>
+        </div>
+      </div>
+
+      <div style="margin-top: 22px;">
+        <h3 style="color: var(--navy); margin-bottom: 6px;">🃏 بطاقات «خطوة اليوم تصنع نجاح الغد» (اضغطي على البطاقة لقلبها)</h3>
+        <div class="flip-grid">
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-front">🌱 خطوة البداية</div>
+              <div class="flip-back">أصعب جزء في المذاكرة هو البدء؛ افتحي كتابكِ لمدة ٥ دقائق فقط وستنطلقين!</div>
+            </div>
+          </div>
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-front">💎 سرّ التفوق</div>
+              <div class="flip-back">المذاكرة المستمرة بساعات معتدلة أفضل بكثير من السهر الطويل ليلة الامتحان.</div>
+            </div>
+          </div>
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-front">🚀 ثقتي بنفسي</div>
+              <div class="flip-back">أنتِ طالبة ذكية وقادرة في مدرسة ظبية بنت النعمان، وكل جهد تبذلينه يصنع مستقبلكِ.</div>
+            </div>
+          </div>
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-front">🌟 مكافأة الإنجاز</div>
+              <div class="flip-back">كافئي نفسكِ باستراحة ممتعة بعد إنهاء كل وحدة دراسية بنجاح!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Test Your Knowledge (Strictly Separated Grades 5, 6, 7, 8) -->
+    <section id="quiz">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title"><span class="badge-icon">🧩</span> اختبري معلوماتكِ وقيّمي جاهزيتكِ</h2>
+          <p class="section-sub">اختاري صفكِ الدراسي لعرض أسئلته ومقياس استعداده بشكل مستقل</p>
+        </div>
+      </div>
+
+      <div class="grade-selector">
+        <button class="grade-pill active" id="gpill-5" onclick="selectQuizGrade(5)">📘 الصف الخامس (٥)</button>
+        <button class="grade-pill" id="gpill-6" onclick="selectQuizGrade(6)">📗 الصف السادس (٦)</button>
+        <button class="grade-pill" id="gpill-7" onclick="selectQuizGrade(7)">📙 الصف السابع (٧)</button>
+        <button class="grade-pill" id="gpill-8" onclick="selectQuizGrade(8)">📕 الصف الثامن (٨)</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+            <h3 style="color: var(--navy);" id="quizGradeTitle">تحدي الأسئلة السريعة — الصف الخامس</h3>
+            <span id="quizScoreBadge" style="background: var(--mint-soft); color: var(--mint-dark); padding: 4px 12px; border-radius: 999px; font-weight: 800;">النتيجة: ٠ / ٥</span>
+          </div>
+          <div id="quizBody"></div>
+          <button class="tab-btn" style="margin-top: 12px;" onclick="resetGradeQuiz()">🔄 إعادة أسئلة هذا الصف</button>
+        </div>
+
+        <div class="card">
+          <h3 style="color: var(--navy); margin-bottom: 6px;" id="readinessTitle">📊 مقياس الاستعداد للمواد — الصف الخامس</h3>
+          <p style="font-size: 0.86rem; color: var(--muted); margin-bottom: 14px;">حرّكي المؤشر لتقييم جاهزيتكِ في كل مادة:</p>
+          <div id="readinessSliders"></div>
+          <div id="readinessAdvice" style="margin-top: 14px; padding: 12px; border-radius: 12px; background: var(--gold-soft); color: #78350f; font-weight: 700; font-size: 0.9rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Social Worker Messages -->
+    <section id="counselor">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title"><span class="badge-icon">💌</span> رسائل من الأخصائيات الاجتماعيات</h2>
+          <p class="section-sub">إعداد: أخصائيات مدرسة ظبية بنت النعمان (١-٨) للتعليم الأساسي</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="sw-card">
+          <div>
+            <h4>💖 الثقة بالنفس</h4>
+            <p>ثقي بقدراتكِ يا ابنتي؛ فكل طالبة تمتلك طاقات رائعة تظهر بالاجتهاد والهدوء. لا تقارني نفسكِ بغيركِ، بل قارني إنجازكِ اليوم بإنجازكِ بالأمس.</p>
+          </div>
+          <button class="like-btn" onclick="toggleLike(this, 'sw1')">❤️ رسالة ملهمة</button>
+        </div>
+        <div class="sw-card">
+          <div>
+            <h4>⏳ إدارة الوقت</h4>
+            <p>الوقت كالكنز الثمين؛ عندما تنظّمين جدولكِ وتوازنين بين الدراسة والراحة، ستشعرين بالسيطرة والاطمئنان قبل دخول قاعة الاختبار.</p>
+          </div>
+          <button class="like-btn" onclick="toggleLike(this, 'sw2')">❤️ رسالة ملهمة</button>
+        </div>
+        <div class="sw-card">
+          <div>
+            <h4>🚫 الابتعاد عن التسويف</h4>
+            <p>تأجيل الدروس يراكم القلق؛ ابدئي الآن ولو بصفحة واحدة، فالإنجاز الصغير اليوم يزيل عنكِ عبء الغد.</p>
+          </div>
+          <button class="like-btn" onclick="toggleLike(this, 'sw3')">❤️ رسالة ملهمة</button>
+        </div>
+        <div class="sw-card">
+          <div>
+            <h4>🌈 التعامل مع الخوف من الاختبارات</h4>
+            <p>القليل من الحماس طبيعي، لكن لا تسمحي للخوف أن يشتّت تركيزكِ. اقرئي السؤال بتمهّل، وابدئي بالإجابة عن الأسئلة السهلة أولاً.</p>
+          </div>
+          <button class="like-btn" onclick="toggleLike(this, 'sw4')">❤️ رسالة ملهمة</button>
+        </div>
+        <div class="sw-card">
+          <div>
+            <h4>🥗 النوم والراحة والتغذية السليمة</h4>
+            <p>عقلكِ السليم يحتاج إلى نوم كافٍ، وشرب الماء، وغذاء متوازن. ابتعدي عن المنبهات والسهر، فصحتكِ هي أساس تفوقكِ.</p>
+          </div>
+          <button class="like-btn" onclick="toggleLike(this, 'sw5')">❤️ رسالة ملهمة</button>
+        </div>
+        <div class="sw-card" style="background: linear-gradient(135deg, #f0fdf4, #ecfdf5); border-right-color: var(--mint);">
+          <div>
+            <h4>🤝 نحن معكِ دائماً</h4>
+            <p>أبواب غرفة الأخصائيات الاجتماعيات في مدرسة ظبية بنت النعمان مفتوحة لكِ دائماً للاستشارة والدعم والتشجيع. نتمنى لكِ كل التوفيق والتميّز!</p>
+          </div>
+          <button class="btn btn-mint" style="padding: 8px 14px; font-size: 0.85rem;" onclick="sharePlatform()">📤 مشاركة المنصة مع زميلاتكِ</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p style="font-size: 1.05rem; margin-bottom: 6px;"><strong>منصة «رحلتي نحو التميّز»</strong> — مدرسة ظبية بنت النعمان (١-٨) للتعليم الأساسي</p>
+    <p style="font-size: 0.92rem; color: #cbd5e1;">إعداد: أخصائيات مدرسة ظبية | العام الدراسي ٢٠٢٦ / ٢٠٢٧م</p>
+  </footer>
+
+  <div class="toast" id="toast">تم الحفظ بنجاح!</div>
+
+  <script>
+    // Toast Helper
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2600);
+    }
+
+    // Share Platform
+    function sharePlatform() {
+      const text = "🌟 منصة «رحلتي نحو التميّز» 🌟\nمدرسة ظبية بنت النعمان (١-٨) للتعليم الأساسي\nإعداد: أخصائيات مدرسة ظبية\n" + window.location.href;
+      if (navigator.share) {
+        navigator.share({ title: 'رحلتي نحو التميّز', text: text, url: window.location.href }).catch(() => {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(text);
+        showToast('تم نسخ رابط ورسالة المنصة للمشاركة!');
+      }
+    }
+
+    // 1. Countdown Timer
+    const defaultTarget = "2026-12-20T08:00";
+    let countdownTarget = localStorage.getItem('zubaydah_cd_target') || defaultTarget;
+    document.getElementById('examStartInput').value = countdownTarget;
+
+    function updateCountdownTarget() {
+      const val = document.getElementById('examStartInput').value;
+      if (val) {
+        countdownTarget = val;
+        localStorage.setItem('zubaydah_cd_target', val);
+        showToast('تم تحديث موعد بدء الاختبارات!');
+      }
+    }
+
+    function tickCountdown() {
+      const targetTime = new Date(countdownTarget).getTime();
+      const now = Date.now();
+      const diff = Math.max(0, targetTime - now);
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+      document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
+    }
+    setInterval(tickCountdown, 1000);
+    tickCountdown();
+
+    // 2. Exam Schedules (Grades 5-8 Only)
+    const defaultSchedules = {
+      "78": [
+        { day: "الأحد", date: "٢٠٢٦/١٢/٢٠م", subject: "الرياضيات", duration: "ساعة ونصف", morning: "٨:٠٠ - ٩:٣٠", evening: "١١:٣٠ - ١:٠٠", next: true },
+        { day: "الاثنين", date: "٢٠٢٦/١٢/٢١م", subject: "الدراسات الاجتماعية", duration: "ساعة ونصف", morning: "٨:٠٠ - ٩:٣٠", evening: "١١:٣٠ - ١:٠٠", next: false },
+        { day: "الثلاثاء", date: "٢٠٢٦/١٢/٢٢م", subject: "التربية الإسلامية", duration: "ساعتان", morning: "٨:٠٠ - ١٠:٠٠", evening: "١١:٣٠ - ١:٣٠", next: false },
+        { day: "الأربعاء", date: "٢٠٢٦/١٢/٢٣م", subject: "اللغة الإنجليزية", duration: "ساعتان", morning: "٨:٠٠ - ١٠:٠٠", evening: "١١:٣٠ - ١:٣٠", next: false },
+        { day: "الخميس", date: "٢٠٢٦/١٢/٢٤م", subject: "اللغة العربية", duration: "ساعتان", morning: "٨:٠٠ - ١٠:٠٠", evening: "١١:٣٠ - ١:٣٠", next: false },
+        { weekend: true, label: "الجمعة والسبت (٢٥ - ٢٦ / ١٢ / ٢٠٢٦م) إجازة نهاية الأسبوع" },
+        { day: "الأحد", date: "٢٠٢٦/١٢/٢٧م", subject: "العلوم", duration: "ساعة ونصف", morning: "٨:٠٠ - ٩:٣٠", evening: "١١:٣٠ - ١:٠٠", next: false }
+      ],
+      "56": [
+        { day: "الأحد", date: "٢٠٢٦/١٢/٢٠م", subject: "الرياضيات", duration: "ساعة ونصف", morning: "٨:٠٠ - ٩:٣٠", evening: "١١:٣٠ - ١:٠٠", next: true },
+        { day: "الاثنين", date: "٢٠٢٦/١٢/٢١م", subject: "الدراسات الاجتماعية", duration: "ساعة ونصف", morning: "٨:٠٠ - ٩:٣٠", evening: "١١:٣٠ - ١:٠٠", next: false },
+        { day: "الثلاثاء", date: "٢٠٢٦/١٢/٢٢م", subject: "التربية الإسلامية", duration: "ساعتان", morning: "٨:٠٠ - ١٠:٠٠", evening: "١١:٣٠ - ١:٣٠", next: false },
+        { day: "الأربعاء", date: "٢٠٢٦/١٢/٢٣م", subject: "اللغة الإنجليزية", duration: "ساعة ونصف", morning: "٨:٠٠ - ٩:٣٠", evening: "١١:٣٠ - ١:٠٠", next: false },
+        { day: "الخميس", date: "٢٠٢٦/١٢/٢٤م", subject: "اللغة العربية", duration: "ساعتان", morning: "٨:٠٠ - ١٠:٠٠", evening: "١١:٣٠ - ١:٣٠", next: false },
+        { weekend: true, label: "الجمعة والسبت (٢٥ - ٢٦ / ١٢ / ٢٠٢٦م) إجازة نهاية الأسبوع" },
+        { day: "الأحد", date: "٢٠٢٦/١٢/٢٧م", subject: "العلوم", duration: "ساعة ونصف", morning: "٨:٠٠ - ٩:٣٠", evening: "١١:٣٠ - ١:٠٠", next: false }
+      ]
+    };
+
+    let schedules = JSON.parse(localStorage.getItem('zubaydah_schedules_58')) || defaultSchedules;
+    let currentGroup = '78';
+    let currentShift = 'morning';
+
+    function saveSchedules() {
+      localStorage.setItem('zubaydah_schedules_58', JSON.stringify(schedules));
+    }
+
+    function switchScheduleGroup(grp) {
+      currentGroup = grp;
+      document.getElementById('tab-78').classList.toggle('active', grp === '78');
+      document.getElementById('tab-56').classList.toggle('active', grp === '56');
+      renderSchedule();
+    }
+
+    function switchShift(shift) {
+      currentShift = shift;
+      ['morning', 'evening', 'both'].forEach(s => {
+        document.getElementById('shift-' + s).classList.toggle('active', s === shift);
+      });
+      renderSchedule();
+    }
+
+    function renderSchedule() {
+      const thead = document.getElementById('examTableHead');
+      const tbody = document.getElementById('examTableBody');
+      let timeHeaders = '';
+      if (currentShift === 'morning') timeHeaders = '<th>وقت الإجابة (الفترة الصباحية)</th>';
+      else if (currentShift === 'evening') timeHeaders = '<th>وقت الإجابة (الفترة المسائية)</th>';
+      else timeHeaders = '<th>الفترة الصباحية</th><th>الفترة المسائية</th>';
+
+      thead.innerHTML = `<tr>
+        <th>اليوم</th>
+        <th>التاريخ</th>
+        <th>المادة</th>
+        <th>زمن الامتحان</th>
+        ${timeHeaders}
+        <th>إجراءات</th>
+      </tr>`;
+
+      const rows = schedules[currentGroup];
+      tbody.innerHTML = '';
+      rows.forEach((item, idx) => {
+        if (item.weekend) {
+          const cols = currentShift === 'both' ? 7 : 6;
+          tbody.innerHTML += `<tr class="weekend-row"><td colspan="${cols}">🌿 ${item.label}</td></tr>`;
+          return;
+        }
+        let timeCells = '';
+        if (currentShift === 'morning') timeCells = `<td>${item.morning}</td>`;
+        else if (currentShift === 'evening') timeCells = `<td>${item.evening}</td>`;
+        else timeCells = `<td>${item.morning}</td><td>${item.evening}</td>`;
+
+        tbody.innerHTML += `<tr class="${item.next ? 'highlight-exam' : ''}">
+          <td>${item.day}</td>
+          <td>${item.date}</td>
+          <td><strong>${item.subject}</strong> ${item.next ? '<span class="badge-next">الاختبار القادم</span>' : ''}</td>
+          <td>${item.duration}</td>
+          ${timeCells}
+          <td>
+            <button class="action-icon-btn ${item.next ? 'star-active' : ''}" title="تمييز كاختبار قادم" onclick="toggleNextExam(${idx})">⭐</button>
+            <button class="action-icon-btn" title="تعديل" onclick="editExamRow(${idx})">✏️</button>
+            <button class="action-icon-btn del-btn" title="حذف" onclick="deleteExamRow(${idx})">🗑️</button>
+          </td>
+        </tr>`;
+      });
+    }
+
+    function toggleNextExam(idx) {
+      schedules[currentGroup].forEach((r, i) => { if (!r.weekend) r.next = (i === idx ? !r.next : false); });
+      saveSchedules();
+      renderSchedule();
+    }
+
+    function editExamRow(idx) {
+      const r = schedules[currentGroup][idx];
+      const newSub = prompt('تعديل اسم المادة:', r.subject);
+      if (newSub === null) return;
+      const newDate = prompt('تعديل التاريخ:', r.date);
+      if (newDate === null) return;
+      const newDur = prompt('تعديل زمن الامتحان:', r.duration);
+      if (newDur === null) return;
+      r.subject = newSub.trim() || r.subject;
+      r.date = newDate.trim() || r.date;
+      r.duration = newDur.trim() || r.duration;
+      saveSchedules();
+      renderSchedule();
+      showToast('تم تعديل بيانات المادة بنجاح!');
+    }
+
+    function deleteExamRow(idx) {
+      if (confirm('هل ترغبين في حذف هذه المادة من الجدول؟')) {
+        schedules[currentGroup].splice(idx, 1);
+        saveSchedules();
+        renderSchedule();
+        showToast('تم حذف المادة.');
+      }
+    }
+
+    function addExamRow(e) {
+      e.preventDefault();
+      schedules[currentGroup].push({
+        day: document.getElementById('newDay').value,
+        date: document.getElementById('newDate').value,
+        subject: document.getElementById('newSubject').value,
+        duration: document.getElementById('newDuration').value,
+        morning: document.getElementById('newMorning').value,
+        evening: document.getElementById('newEvening').value,
+        next: false
+      });
+      saveSchedules();
+      renderSchedule();
+      e.target.reset();
+      showToast('تمت إضافة المادة إلى الجدول!');
+    }
+    renderSchedule();
+
+    // 3. Pomodoro & Checklist
+    let pomoSeconds = 25 * 60;
+    let pomoInterval = null;
+    function renderPomo() {
+      const m = Math.floor(pomoSeconds / 60);
+      const s = pomoSeconds % 60;
+      document.getElementById('pomoDisplay').textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    }
+    function startPomo() {
+      if (pomoInterval) return;
+      pomoInterval = setInterval(() => {
+        if (pomoSeconds > 0) { pomoSeconds--; renderPomo(); }
+        else { clearInterval(pomoInterval); pomoInterval = null; showToast('🎉 أحسنتِ! انتهت جلسة التركيز، خذي استراحة ٥ دقائق.'); }
+      }, 1000);
+    }
+    function pausePomo() { clearInterval(pomoInterval); pomoInterval = null; }
+    function resetPomo() { pausePomo(); pomoSeconds = 25 * 60; renderPomo(); }
+
+    const checklistItems = [
+      "مراجعة جميع دروس الوحدة وتحديد النقاط المهمة",
+      "حل أسئلة الكتاب المدرسي والأنشطة الصفية",
+      "الاطلاع على ملخصات ونماذج اختبارات بوابة زاويتي",
+      "كتابة ملخص سريع للقوانين أو القواعد الأساسية",
+      "تجهيز الأدوات المدرسية والآلة الحاسبة (إن وجدت)",
+      "النوم مبكراً لمدة ٧ ساعات على الأقل قبل الاختبار"
+    ];
+    let checkedState = JSON.parse(localStorage.getItem('zubaydah_checklist')) || Array(checklistItems.length).fill(false);
+
+    function renderChecklist() {
+      const container = document.getElementById('checklistContainer');
+      container.innerHTML = '';
+      checklistItems.forEach((text, i) => {
+        container.innerHTML += `<label class="checklist-item ${checkedState[i] ? 'done' : ''}">
+          <input type="checkbox" ${checkedState[i] ? 'checked' : ''} onchange="toggleCheck(${i})" />
+          <span>${text}</span>
+        </label>`;
+      });
+      const doneCount = checkedState.filter(Boolean).length;
+      const pct = Math.round((doneCount / checklistItems.length) * 100);
+      document.getElementById('checklistPercent').textContent = `الجاهزية: ${pct}٪`;
+      document.getElementById('checklistBar').style.width = pct + '%';
+    }
+    function toggleCheck(i) {
+      checkedState[i] = !checkedState[i];
+      localStorage.setItem('zubaydah_checklist', JSON.stringify(checkedState));
+      renderChecklist();
+    }
+    renderChecklist();
+
+    // 4. Motivation, Goal, Achievements
+    const quotes = [
+      "«كل يوم تدرسين فيه هو خطوة تقرّبك من حلمك.»",
+      "«النجاح لا يأتي صدفة، بل هو ثمرة خطوات صغيرة تلتزمين بها كل يوم.»",
+      "«ثقي بقدراتكِ؛ فالمثابرة تصنع من الطموح واقعاً مشرقاً.»",
+      "«لا تؤجلي عمل اليوم إلى الغد، فالإنجاز المبكر يمنحكِ راحة البال.»",
+      "«أنتِ قادرة على التميّز والتفوق، فقط ابدئي بعزيمة وتوكل على الله.»"
+    ];
+    let quoteIdx = 0;
+    function nextQuote() {
+      quoteIdx = (quoteIdx + 1) % quotes.length;
+      document.getElementById('dynamicQuote').textContent = quotes[quoteIdx];
+    }
+
+    const challenges = [
+      "أنهي مراجعة درس واحد كامل اليوم ثم لخّصيه في ٥ نقاط رئيسية!",
+      "حلّي ٥ أسئلة تدريبية من اختبارات سابقة في مادة الرياضيات أو العلوم.",
+      "ذاكري لمدة ٢٥ دقيقة متواصلة دون لمس الهاتف باستخدام مؤقت بومودورو.",
+      "اشرحي قاعدة نحوية أو مفهوماً علمياً لنفسكِ بصوت مرتفع وكأنكِ معلمة."
+    ];
+    let challengeIdx = 0;
+    let starsCount = parseInt(localStorage.getItem('zubaydah_stars') || '0', 10);
+    function updateStarsUI() {
+      document.getElementById('starsCounter').textContent = `⭐ رصيدكِ: ${starsCount} نجمة`;
+    }
+    updateStarsUI();
+
+    function completeChallenge() {
+      starsCount++;
+      localStorage.setItem('zubaydah_stars', starsCount);
+      updateStarsUI();
+      showToast('🎉 رائعة! أضفتِ نجمة جديدة لرصيد إنجازاتكِ!');
+      newChallenge();
+    }
+    function newChallenge() {
+      challengeIdx = (challengeIdx + 1) % challenges.length;
+      document.getElementById('dailyChallengeText').textContent = challenges[challengeIdx];
+    }
+
+    document.getElementById('semesterGoalInput').value = localStorage.getItem('zubaydah_goal') || '';
+    function saveGoal() {
+      localStorage.setItem('zubaydah_goal', document.getElementById('semesterGoalInput').value);
+      showToast('تم حفظ هدفكِ الدراسي بنجاح!');
+    }
+
+    let achievements = JSON.parse(localStorage.getItem('zubaydah_achievements')) || [
+      "الانضمام إلى منصة رحلتي نحو التميّز بمدرسة ظبية بنت النعمان"
+    ];
+    function renderAchievements() {
+      const list = document.getElementById('achievementsList');
+      list.innerHTML = '';
+      achievements.forEach((item, idx) => {
+        list.innerHTML += `<div class="achievement-tag">
+          <span>🏅 ${item}</span>
+          <button onclick="removeAchievement(${idx})" style="border:none;background:none;cursor:pointer;color:#b91c1c;">✖</button>
+        </div>`;
+      });
+    }
+    function addAchievement() {
+      const inp = document.getElementById('achievementInput');
+      if (!inp.value.trim()) return;
+      achievements.unshift(inp.value.trim());
+      localStorage.setItem('zubaydah_achievements', JSON.stringify(achievements));
+      inp.value = '';
+      renderAchievements();
+      showToast('أحسنتِ! تم تسجيل إنجازكِ.');
+    }
+    function removeAchievement(idx) {
+      achievements.splice(idx, 1);
+      localStorage.setItem('zubaydah_achievements', JSON.stringify(achievements));
+      renderAchievements();
+    }
+    renderAchievements();
+
+    // 5. Quiz & Readiness Strictly Separated for Grades 5, 6, 7, 8
+    const gradeNames = { 5: "الصف الخامس", 6: "الصف السادس", 7: "الصف السابع", 8: "الصف الثامن" };
+    const quizBank = {
+      5: [
+        { q: "ما القيمة المكانية للرقم ٧ في العدد ٤٧٢٥٠؟", opts: ["٧٠٠", "٧٠٠٠", "٧٠٠٠٠"], ans: 1 },
+        { q: "أي الأجزاء التالية في النبات مسؤول عن امتصاص الماء والأملاح؟", opts: ["الأوراق", "الجذور", "الأزهار"], ans: 1 },
+        { q: "ما إعراب كلمة (الطالبةُ) في جملة: اجتهدتِ الطالبةُ؟", opts: ["فاعل مرفوع", "مفعول به منصوب", "خبر مرفوع"], ans: 0 },
+        { q: "كم عدد الصلوات المفروضة في اليوم والليلة؟", opts: ["٣ صلوات", "٥ صلوات", "٧ صلوات"], ans: 1 },
+        { q: "Choose the correct word: She ___ to school every day.", opts: ["go", "goes", "going"], ans: 1 }
+      ],
+      6: [
+        { q: "ناتج ضرب ٠.٥ × ١٠ يساوي:", opts: ["٠.٠٥", "٥", "٥٠"], ans: 1 },
+        { q: "تسمى العملية التي يتحول فيها السائل إلى غاز بالتسخين:", opts: ["التكثف", "التبخر", "الانصهار"], ans: 1 },
+        { q: "عاصمة سلطنة عُمان هي:", opts: ["صلالة", "نزوى", "مسقط"], ans: 2 },
+        { q: "نوع الجمع في كلمة (معلمات) هو:", opts: ["جمع مذكر سالم", "جمع مؤنث سالم", "جمع تكسير"], ans: 1 },
+        { q: "What is the past tense of 'write'?", opts: ["wrote", "written", "writing"], ans: 0 }
+      ],
+      7: [
+        { q: "إذا كان ٢س + ٣ = ١١، فإن قيمة س تساوي:", opts: ["٤", "٥", "٧"], ans: 0 },
+        { q: "وحدة قياس القوة في النظام الدولي هي:", opts: ["الجول", "النيوتن", "الواط"], ans: 1 },
+        { q: "الفعل المضارع المرفوع وعلامة رفعه ثبوت النون يكون من:", opts: ["الأفعال الخمسة", "الأسماء الخمسة", "الأفعال الناسخة"], ans: 0 },
+        { q: "تقع سلطنة عُمان في الجزء الجنوبي الشرقي من:", opts: ["شبه الجزيرة العربية", "قارة أفريقيا", "شرق آسيا"], ans: 0 },
+        { q: "Identify the adjective: 'The clever student solved the puzzle.'", opts: ["student", "clever", "solved"], ans: 1 }
+      ],
+      8: [
+        { q: "ميل المستقيم المار بالنقطتين (١، ٢) و (٣، ٦) يساوي:", opts: ["٢", "٣", "٤"], ans: 0 },
+        { q: "الغاز الأساسي اللازم لعملية التنفس الخلوي في الكائنات الحية هو:", opts: ["النيتروجين", "الأكسجين", "ثاني أكسيد الكربون"], ans: 1 },
+        { q: "الاسم الواقع بعد (إنّ) يكون دائماً:", opts: ["مرفوعاً", "منصوباً", "مجزوماً"], ans: 1 },
+        { q: "تُعرف الحركة المستمرة للمياه بين سطح الأرض والغلاف الجوي بـ:", opts: ["دورة المياه في الطبيعة", "التعرية", "المد والجزر"], ans: 0 },
+        { q: "Complete: If you study hard, you ___ succeed.", opts: ["would", "will", "had"], ans: 1 }
+      ]
+    };
+
+    const subjectsList = ["الرياضيات", "العلوم", "اللغة العربية", "اللغة الإنجليزية", "التربية الإسلامية", "الدراسات الاجتماعية"];
+    let activeQuizGrade = 5;
+    let gradeQuizState = { 5: {}, 6: {}, 7: {}, 8: {} };
+    let readinessData = JSON.parse(localStorage.getItem('zubaydah_readiness_58')) || {
+      5: [70, 75, 80, 65, 85, 75],
+      6: [70, 75, 80, 65, 85, 75],
+      7: [70, 75, 80, 65, 85, 75],
+      8: [70, 75, 80, 65, 85, 75]
+    };
+
+    function selectQuizGrade(g) {
+      activeQuizGrade = g;
+      [5, 6, 7, 8].forEach(num => {
+        document.getElementById('gpill-' + num).classList.toggle('active', num === g);
+      });
+      document.getElementById('quizGradeTitle').textContent = `تحدي الأسئلة السريعة — ${gradeNames[g]}`;
+      document.getElementById('readinessTitle').textContent = `📊 مقياس الاستعداد للمواد — ${gradeNames[g]}`;
+      renderGradeQuiz();
+      renderReadiness();
+    }
+
+    function renderGradeQuiz() {
+      const questions = quizBank[activeQuizGrade];
+      const state = gradeQuizState[activeQuizGrade];
+      const body = document.getElementById('quizBody');
+      let score = 0;
+      body.innerHTML = '';
+
+      questions.forEach((item, qIdx) => {
+        const chosen = state[qIdx];
+        if (chosen === item.ans) score++;
+        let optsHtml = '';
+        item.opts.forEach((opt, oIdx) => {
+          let cls = 'quiz-option';
+          if (chosen !== undefined) {
+            if (oIdx === item.ans) cls += ' correct';
+            else if (oIdx === chosen) cls += ' wrong';
+          }
+          optsHtml += `<button class="${cls}" ${chosen !== undefined ? 'disabled' : ''} onclick="answerQuiz(${qIdx}, ${oIdx})">${opt}</button>`;
+        });
+        body.innerHTML += `<div style="margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid #f1f5f9;">
+          <p style="font-weight: 800; margin-bottom: 8px; color: var(--navy);">${qIdx + 1}. ${item.q}</p>
+          ${optsHtml}
+        </div>`;
+      });
+      document.getElementById('quizScoreBadge').textContent = `النتيجة: ${score} / ${questions.length}`;
+    }
+
+    function answerQuiz(qIdx, oIdx) {
+      gradeQuizState[activeQuizGrade][qIdx] = oIdx;
+      renderGradeQuiz();
+    }
+
+    function resetGradeQuiz() {
+      gradeQuizState[activeQuizGrade] = {};
+      renderGradeQuiz();
+    }
+
+    function renderReadiness() {
+      const vals = readinessData[activeQuizGrade];
+      const container = document.getElementById('readinessSliders');
+      container.innerHTML = '';
+      let minVal = 101, minSub = '';
+
+      subjectsList.forEach((sub, idx) => {
+        const val = vals[idx];
+        if (val < minVal) { minVal = val; minSub = sub; }
+        container.innerHTML += `<div class="readiness-row">
+          <div class="readiness-header">
+            <span>${sub}</span>
+            <span style="color: var(--mint-dark);">${val}٪</span>
+          </div>
+          <input type="range" min="0" max="100" value="${val}" oninput="updateReadiness(${idx}, this.value)" />
+        </div>`;
+      });
+
+      document.getElementById('readinessAdvice').innerHTML =
+        `💡 توصية ذكية (${gradeNames[activeQuizGrade]}): المادة الأقل جاهزية لديكِ حالياً هي <strong>«${minSub}» (${minVal}٪)</strong>. خصّصي لها جلسة مراجعة اليوم واستعيني بملخصات <a href="https://zawity.moe.gov.om/" target="_blank" style="color: var(--navy); text-decoration: underline;">بوابة زاويتي</a>.`;
+    }
+
+    function updateReadiness(idx, val) {
+      readinessData[activeQuizGrade][idx] = parseInt(val, 10);
+      localStorage.setItem('zubaydah_readiness_58', JSON.stringify(readinessData));
+      renderReadiness();
+    }
+
+    selectQuizGrade(5);
+
+    // 6. Social Worker Likes
+    function toggleLike(btn, id) {
+      btn.classList.toggle('liked');
+      btn.textContent = btn.classList.contains('liked') ? '❤️ أعجبتني الرسالة' : '❤️ رسالة ملهمة';
+    }
+  </script>
+</body>
+</html>
